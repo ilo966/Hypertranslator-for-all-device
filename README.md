@@ -1,0 +1,1 @@
+# Hypertranslator-for-all-device
